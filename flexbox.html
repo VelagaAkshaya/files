@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> flexbox</title>
+</head>
+<body>
+    <div class="containeer">
+    <div class="box"> 1
+        <ul><li> noodles</li>
+        <li> puri </li>
+    <li> briyani</li></ul> </div>
+    <div class="box"> 2 
+        <ul><li> water </li>
+        <li> chocolate</li></ul>
+    </div>
+    <div class="box"> 3
+        <ul> <li> pink</li>
+        <li> orange </li></ul> </div>
+    
+    <style> 
+        .containeer{
+            color:blue;
+            background-color:beige;
+            display:flex;
+            flex-direction: row-reverse;
+            flex-wrap: wrap-reverse;
+            justify-content:center;
+            align-content:space-between;
+        }
+        .box{
+            background-color: crimson;
+            max-height:150px ;
+            min-height: 100px;
+            max-width: 150px;
+            min-width: 100px;
+            border-radius: 20%;
+            box-shadow: 2px 2px 2px green;
+         }
+    </style>
+</body>
+</html>
