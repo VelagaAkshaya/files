@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body{
+    background-color: black;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.navbar{
+    position: fixed;
+    left: 0;
+    top:0;
+    width:100%;
+    padding:25px 9%;
+    background-color: slateblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+h1{
+    color: rgb(181, 178, 184);
+    color:rgb(230, 220, 245);
+    font-size: 30px;
+    font-weight: 700;
+    padding: 300px;
+    text-align: center;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+nav li{
+    margin: 0 15px;
+}
+img{
+    display: flex;
+    background-color: blueviolet;
+    flex-direction: column;
+    justify-content: space-around;
+}
